@@ -8,8 +8,8 @@ Desarrollo independiente del portal nuevo, separado de `infolonsocietyacademy/Po
 - Inicio con perfil y portada, temas claro/oscuro, navegación por sección, calendario, historial, academia, administración y diseño de Copy Trading.
 - Datos de muestra guardados localmente en el navegador. Las cuentas MT5 y el Copy Trading no ejecutan operaciones reales.
 - Supabase de producción no está configurado ni conectado. No se incluyen sus claves, funciones, migraciones ni datos de alumnos.
-- Sin flujos automáticos de despliegue, sincronización del VPS o cambios en el portal anterior.
-- El código no sustituye el control de acceso: mantener el repositorio privado y cualquier vista de prueba restringida al propietario.
+- Publicación automática en GitHub Pages al actualizar `main`: construye `dist/`, ejecuta las pruebas y publica únicamente la aplicación 2.0.
+- Vista pública con datos de muestra. No introducir credenciales ni datos reales de alumnos en el código.
 
 ## Desarrollo
 
@@ -30,3 +30,9 @@ El almacenamiento local conserva la clave `olon.portal.v2.workspace.1`. Cambiar 
 La conexión de usuarios, cuentas, licencias, pagos, notificaciones, archivos y estadísticas reales se hará después de la autorización explícita de Erick. Consultar [MIGRACION_SUPABASE.md](MIGRACION_SUPABASE.md).
 
 La referencia visual y funcional de la versión privada está documentada en [PREVIEW.md](PREVIEW.md). Sus verificaciones históricas corresponden a la vista privada original; este repositorio tiene sus propias pruebas.
+
+## Vista web
+
+[Ver Portal del Trader 2.0](https://infolonsocietyacademy.github.io/Portal-del-Trader-2.0/)
+
+Conserva el diseño de la versión privada 11 de ChatGPT. Los datos locales del enlace privado no se transfieren entre dominios. La publicación no conecta Supabase ni ejecuta operaciones reales.

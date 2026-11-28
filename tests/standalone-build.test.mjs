@@ -22,7 +22,7 @@ test('standalone output contains the complete v2 entry point and its local asset
   }
 });
 
-test('standalone output has no production backend configuration or deployment automation', async () => {
+test('standalone output has no production backend configuration', async () => {
   async function inspect(dir) {
     for (const item of await readdir(dir, { withFileTypes: true })) {
       const file = path.join(dir, item.name);
@@ -32,7 +32,7 @@ test('standalone output has no production backend configuration or deployment au
     }
   }
   await inspect('dist');
-  for (const file of ['.github/workflows', 'supabase', 'service-worker.js', 'dist/service-worker.js']) {
+  for (const file of ['supabase', 'service-worker.js', 'dist/service-worker.js']) {
     await assert.rejects(access(file), { code: 'ENOENT' });
   }
 });

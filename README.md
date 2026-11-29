@@ -36,3 +36,9 @@ La referencia visual y funcional de la versión privada está documentada en [PR
 [Ver Portal del Trader 2.0](https://infolonsocietyacademy.github.io/Portal-del-Trader-2.0/)
 
 Conserva el diseño de la versión privada 11 de ChatGPT. Los datos locales del enlace privado no se transfieren entre dominios. La publicación no conecta Supabase ni ejecuta operaciones reales.
+
+## Acceso (vista previa)
+
+La página de entrada incluye iniciar sesión, crear cuenta (nombre real, correo y confirmación de contraseña) y recuperar acceso. Mantiene el estilo del portal y ofrece **Explorar la demo** por separado. Los formularios validan los campos, pero no crean usuarios, no envían correos y no guardan contraseñas. Desde la demo se puede volver a la pantalla de acceso.
+
+`design-proposals/portal-auth-model.mjs` prepara un adaptador para las operaciones de Supabase Auth; no tiene cliente ni configuración activos. Antes de habilitarlo hay que elegir el proyecto, configurar los enlaces de confirmación y recuperación, completar el cambio de contraseña y las sesiones, y aplicar permisos y aislamiento de datos. El portal tras el botón de demo sigue mostrando únicamente los datos de muestra originales; la pantalla de acceso no constituye una barrera de seguridad para datos reales.
